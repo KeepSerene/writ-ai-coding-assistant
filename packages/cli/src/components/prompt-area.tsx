@@ -447,7 +447,7 @@ function PromptArea({
             backgroundColor={colors.warning}
           >
             <text fg={colors.onWarning}>
-              Demo limit reached (3/3). Quota resets{" "}
+              Demo limit reached (2/2). Quota resets{" "}
               {format(new Date(quotaError.resetsAt), "MMM d, yyyy 'at' h:mm a")}
               .
             </text>

@@ -324,7 +324,7 @@ The published CLI ships with public-safe defaults baked in for `WRIT_API_BASE_UR
 
 ## Rate Limits & Portfolio Quota
 
-This project is hosted as a personal portfolio demo, not a production SaaS — so the deployed server enforces a rolling **7-day quota of 3 messages per authenticated user** (`requirePortfolioQuota` middleware, production only) to keep hosting costs predictable. Separately, every request also checks the user's Polar.sh compute-credit balance via `requireComputeCredits`.
+This project is hosted as a personal portfolio demo, not a production SaaS — so the deployed server enforces a rolling **7-day quota of 2 messages per authenticated user** (`requirePortfolioQuota` middleware, production only) to keep hosting costs predictable. Separately, every request also checks the user's Polar.sh compute-credit balance via `requireComputeCredits`.
 
 If you want unlimited usage, the recommended path is to self-host: clone the repo, supply your own LLM provider keys, and point the CLI at your own server via the `WRIT_API_BASE_URL` environment variable.
 

@@ -141,7 +141,7 @@ None of these are secrets — `writ` is a public OAuth client (PKCE), so there's
 
 ## Demo Limits
 
-The hosted demo server enforces a rolling **7-day quota of 3 messages per account** to keep a free-tier deployment sane — this is a portfolio project, not a hosted product. If you hit it, the CLI will tell you when it resets. For unlimited use, [self-host the server](https://github.com/KeepSerene/writ-ai-coding-assistant#deployment) with your own LLM provider keys and point this CLI at it as shown above.
+The hosted demo server enforces a rolling **7-day quota of 2 messages per account** to keep a free-tier deployment sane — this is a portfolio project, not a hosted product. If you hit it, the CLI will tell you when it resets. For unlimited use, [self-host the server](https://github.com/KeepSerene/writ-ai-coding-assistant#deployment) with your own LLM provider keys and point this CLI at it as shown above.
 
 ## Building From Source
 

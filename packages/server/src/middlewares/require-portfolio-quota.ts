@@ -2,7 +2,7 @@ import { createMiddleware } from "hono/factory";
 import { db } from "@writ/db/client";
 import type { AuthenticatedEnv } from "./require-auth";
 
-const QUOTA_LIMIT = 3;
+const QUOTA_LIMIT = 2;
 const QUOTA_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const isProd = process.env["NODE_ENV"] === "production";
 
